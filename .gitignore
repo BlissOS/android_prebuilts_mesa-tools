@@ -1,2 +1,9 @@
 /root/lib64/libLLVM.so.20.1
 /root/lib64/libclang-cpp.so.20.1
+# Ubuntu 26.04 compat (from install-ubuntu26-compat-libs.sh)
+/root/lib64/libxml2.so.2
+/root/lib64/libxml2.so.2.*
+/root/lib64/libicuuc.so.74
+/root/lib64/libicuuc.so.74.*
+/root/lib64/libicudata.so.74
+/root/lib64/libicudata.so.74.*
